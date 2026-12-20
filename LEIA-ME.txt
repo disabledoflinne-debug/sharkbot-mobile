@@ -1,0 +1,17 @@
+Cópia offline INTERATIVA
+
+Origem: https://sharkbot.com.br/dashboard
+
+Como abrir:
+  1. Extraia este .zip numa pasta.
+  2. Windows: dê dois cliques em iniciar.bat.
+     Mac/Linux: abra o terminal na pasta e rode: bash iniciar.sh
+  3. O navegador abre em http://localhost:8000 com o site funcionando.
+
+Precisa do Node.js (nodejs.org) OU do Python 3 (python.org) instalado.
+Não abra o index direto do disco: é o servidor que faz cliques, rotas e scripts funcionarem.
+
+Limites: o que depende de servidor externo (login, banco de dados, APIs de outros
+domínios como Supabase/Firebase) não funciona offline; a interface, os efeitos e
+as animações funcionam. Esta cópia pode conter dados da sua sessão: não compartilhe
+sem conferir.

@@ -1,0 +1,29 @@
+SHARKBOT — VERSÃO PARA CELULAR (iOS E ANDROID)
+
+Esta pasta mantém a cópia original do site e acrescenta o necessário para
+publicá-la como um site instalável (PWA).
+
+PUBLICAÇÃO:
+1. Envie esta pasta/repositório para um provedor de hospedagem Node.js
+   que aceite aplicações web (por exemplo, Render).
+2. O provedor deve executar: npm start
+3. Configure um domínio e HTTPS. O endereço precisa abrir publicamente.
+
+INSTALAÇÃO NO IPHONE/iPAD:
+1. Abra o endereço HTTPS no Safari.
+2. Toque em Compartilhar.
+3. Escolha "Adicionar à Tela de Início".
+4. Confirme em Adicionar.
+
+INSTALAÇÃO NO ANDROID:
+1. Abra o endereço HTTPS no Chrome.
+2. Abra o menu ⋮.
+3. Toque em "Instalar app" ou "Adicionar à tela inicial".
+
+IMPORTANTE:
+- Não é necessário instalar Node.js ou Python no celular.
+- A cópia original é um espelho estático do site capturado; APIs, login,
+  pagamentos, banco de dados, notificações push e demais recursos que
+  dependem do backend original podem não funcionar sem esse backend.
+- A aparência e os arquivos originais foram mantidos; foram adicionados
+  apenas o suporte de publicação e os metadados de instalação PWA.

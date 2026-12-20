@@ -1,0 +1,3 @@
+https://sharkbot.com.br/cdn-cgi/rum? (falha ao baixar)
+https://sharkbot.com.br/api/web-push/validate (falha ao baixar)
+https://grainy-gradients.vercel.app/noise.svg (falha ao baixar)

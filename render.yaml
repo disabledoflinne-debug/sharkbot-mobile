@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sharkbot-mobile
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: npm start
